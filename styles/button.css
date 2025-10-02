@@ -1,0 +1,81 @@
+.tweetbutton {
+  color: white;
+  background-color: rgb(74, 156, 214) ;
+  height: 30px;
+  width: 60px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.tweetbutton:hover{
+  opacity: 0.7;
+}
+.tweetbutton:active{
+  opacity: 0.1;
+}
+.Requestnowbutton {
+  padding: 16px 48px 16px 48px;
+  color: white ;
+  background-color: black ;
+  margin-bottom: 30px;
+  border: none;
+  cursor: pointer;
+  transition: opactiy 0.15s;
+}
+
+.AddtoCartbutton {
+  
+  padding: 10px 48px 10px 48px;
+
+  color: black ;
+  background-color: rgb(255, 216, 20);
+  border-color: rgb(255, 216, 20);
+  margin-bottom: 30px;
+  border-style: solid;
+  border-radius: 24px;
+  cursor: pointer;
+  /* transition: opactiy 0.15s;
+  transition: box-shadow 0.15s; */
+  transition: padding-left padding-right 0.15s;
+  
+  ;
+}
+
+.Savebutton {
+  padding: 5px 10px 5px 10px;
+  color: white ;
+  background-color: rgb(48, 164, 79);
+  margin-bottom: 30px;
+  border-radius: 4px;
+  cursor: pointer;
+  border-color: rgb(48, 164, 79);
+  border-style: solid;
+  border-width: 2px;
+  transition: color 0.15s ,
+    background-color 0.15s;
+
+}
+.Requestnowbutton:hover{
+  opacity: 0.6;
+}
+.AddtoCartbutton:hover{
+  /* opacity: 0.6;
+  box-shadow: 5px 5px 10px  rgba(0, 0, 0, 0.4); */
+  padding-left: 100px;
+  padding-right: 100px;
+}
+.Savebutton:hover{
+  color: rgb(48, 164, 79);
+  background-color: white;
+}
+.Requestnowbutton:active{
+  opacity: 0.3;
+}
+.AddtoCartbutton:active{
+  opacity: 0.3;
+}
+.Savebutton:active{
+  opacity: 0.3;
+}

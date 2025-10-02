@@ -1,0 +1,50 @@
+p{
+    font-family: roboto; 
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  .video-title{
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 18px;
+    width: 300px;
+    margin-bottom: 8px;
+  }
+  .video-stat{
+    color: rgb(113, 112, 112);
+    font-size: 14px;
+    margin-bottom: 16px;
+
+    
+  }
+  .video-author{
+    color: rgb(113, 112, 112);
+    margin-bottom: 16px;
+    font-size:14px;
+
+  }
+  .video-description{
+    color: rgb(113, 112, 112);
+    font-size: 14px;
+    width: 280px;
+    margin-bottom: 50px;
+
+  }
+  .apple-text{
+    color: white;
+    background-color: red ;
+    text-align: center;
+    padding : 10px 10px; 
+    width: 600px;
+
+
+  }
+  .shop-text{
+    margin-left: 12px ;
+    cursor: pointer;
+
+  }
+  .shop-text:hover{
+    text-decoration: underline;
+  }
+  
