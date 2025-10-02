@@ -24,7 +24,7 @@ p{
 
   }
   .video-description{
-    color: rgb(113, 112, 112);
+    color: rgba(113, 112, 112, 0.947);
     font-size: 14px;
     width: 280px;
     margin-bottom: 50px;
@@ -32,7 +32,7 @@ p{
   }
   .apple-text{
     color: white;
-    background-color: red ;
+    background-color: rgb(179, 22, 22) ;
     text-align: center;
     padding : 10px 10px; 
     width: 600px;
