@@ -27,7 +27,7 @@ p{
     color: rgba(113, 112, 112, 0.947);
     font-size: 14px;
     width: 280px;
-    margin-bottom: 50px;
+    margin-bottom: 50.0px;
 
   }
   .apple-text{
@@ -35,7 +35,7 @@ p{
     background-color: rgb(179, 22, 22) ;
     text-align: center;
     padding : 10px 10px; 
-    width: 600px;
+    width: 600.0px;
 
 
   }
@@ -47,4 +47,4 @@ p{
   .shop-text:hover{
     text-decoration: underline;
   }
-  
+  /* new plan of doing things */
